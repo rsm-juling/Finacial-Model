@@ -1,0 +1,14 @@
+---
+title: "Lulu Ling"
+image: "DSCF5585.JPEG"
+about: 
+    template: jolla
+    links: 
+    - icon: envelope
+      href: mailto:juling@ucsd.edu
+    - icon: linkedin
+      href: https://www.linkedin.com/in/lululing
+    - icon: github
+      href: https://github.com/rsm-juling
+---
+Hi!! I am Lulu Ling. This is my marketing analytics project. 
